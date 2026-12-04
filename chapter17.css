@@ -1,146 +1,25 @@
-/* CHAPTER 17 - WEBSITE DEPLOYMENT - chapter17.css */
-/* Universal selector */
-* {
-    box-sizing: border-box;
-}
-/* General page styles */
-body {
-    margin: 0;
-    font: 1rem/1.6 Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #333;
-}
-/* Header */
-header {
-    background-color: #242424;
-    color: white;
-    text-align: center;
-    padding: 2rem;
-}
-header h1 {
-    margin: 0;
-}
-/* Flexbox navigation */
-
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 2rem;
-    background-color: #b84008;
-    padding: 1rem;
-}
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
-nav a:hover {
-    text-decoration: underline;
-}
-/* Main content */
-main {
-    max-width: 1100px;
-    margin: auto;
-    padding: 1.5rem;
-}
-section {
-    margin-bottom: 2rem;
-}
-h2, h3 {
-    color: #b84008;
-}
-/* Hero section */
-.hero {
-    text-align: center;
-    padding: 1rem;
-}
-/* CSS Grid */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-}
-/* Technology cards */
-.card {
-    background-color: white;
-    padding: 1.5rem;
-    border: 1px solid #ccc;
-    border-radius: 10px;
-    box-shadow: 0 3px 6px #0002;
-    transition: transform 0.3s;
-}
-.card:hover {
-    transform: translateY(-5px);
-}
-/* Resources section */
-.resources {
-    background-color: #ffe8d5;
-    padding: 2rem;
-    text-align: center;
-    border-radius: 10px;
-}
-/* Button styling */
-.button {
-    display: inline-block;
-    background-color: #b84008;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 5px;
-    text-decoration: none;
-    transition: background-color 0.3s;
-}
-.button:hover {
-    background-color: #242424;
-}
-/* Accessibility */
-a:focus-visible {
-    outline: 3px solid #0066cc;
-    outline-offset: 4px;
-}
-.skip {
-    position: absolute;
-    left: -9999px;
-}
-.skip:focus {
-    left: 1rem;
-    top: 1rem;
-    background-color: white;
-    color: black;
-    padding: 10px;
-    z-index: 10;
-}
-/* Footer */
-footer {
-    background-color: #242424;
-    color: white;
-    text-align: center;
-    padding: 1rem;
-}
-footer a {
-    color: white;
-}
-/* Responsive design */
-@media (max-width: 700px) {
-    .cards {
-        grid-template-columns: 1fr;
-    }
-    nav {
-        flex-direction: column;
-        align-items: center;
-        gap: 0.75rem;
-    }
-
-    header h1 {
-        font-size: 1.5rem;
-    }
-}
-/* Reduced motion accessibility */
-@media (prefers-reduced-motion: reduce) {
-    .card, .button {
-        transition: none;
-    }
-    .card:hover {
-        transform: none;
-    }
-}
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.65 Arial, sans-serif; color: #182b45; background: #edf2f8; }
+header { background: linear-gradient(120deg,#09254e,#174d91); color: white; padding: 3rem 1.5rem; text-align: center; border-bottom: 6px solid #c92335; }
+h1 { font-size: clamp(2rem,6vw,3.6rem); margin: 0; line-height: 1.15; }
+.eyebrow,.number { font-size: .8rem; font-weight: bold; letter-spacing: .12em; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; background: #a71930; padding: 1rem; }
+nav a,footer a { color: white; font-weight: bold; }
+a { color: #174d91; }
+main { max-width: 1100px; margin: auto; padding: 1.5rem; }
+section { margin-bottom: 2rem; }
+.hero { background: white; border-left: 7px solid #c92335; padding: 2rem; border-radius: 12px; }
+h2 { font-size: 1.8rem; margin-top: 0; }
+.cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
+.card { background: white; border-top: 5px solid #174d91; border-radius: 10px; padding: 1.5rem; box-shadow: 0 4px 12px #09254e18; transition: transform .2s; }
+.card:hover { transform: translateY(-4px); }
+.number { color: #a71930; }
+.panel { background: #dce8f6; border-radius: 12px; padding: 1.5rem; }
+.button { display: inline-block; background: #a71930; color: white; padding: .7rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.button:hover { background: #09254e; }
+footer { background: #09254e; color: white; text-align: center; padding: 1.5rem; }
+a:focus-visible { outline: 3px solid #e49b00; outline-offset: 4px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: white; padding: .7rem; z-index: 10; }
+@media (max-width: 700px) { .cards { grid-template-columns: 1fr; } nav { gap: .8rem; } .hero { padding: 1.2rem; } }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
